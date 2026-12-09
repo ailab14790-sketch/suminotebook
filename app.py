@@ -1,3 +1,4 @@
+cat << 'EOF' > app.py
 import html
 import io
 import json
@@ -15,9 +16,6 @@ from groq import Groq
 from pypdf import PdfReader
 from youtube_transcript_api import YouTubeTranscriptApi
 
-# ---------------------------------------------------------------------------
-# Page Configuration & Custom UI Styling
-# ---------------------------------------------------------------------------
 st.set_page_config(
     page_title="Note AI | Grounded Research Workspace",
     page_icon="📓",
@@ -98,4 +96,41 @@ html, body, [class*="css"] {
     padding: 0.15rem 0.55rem;
     border-radius: 6px;
     font-size: 0.74rem;
-    font-weight: 60
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+.badge-pdf { background: #fee2e2; color: #991b1b; }
+.badge-docx { background: #dbeafe; color: #1e40af; }
+.badge-txt { background: #f1f5f9; color: #334155; }
+.badge-url { background: #dcfce7; color: #166534; }
+.badge-yt { background: #ffedd5; color: #9a3412; }
+.badge-text { background: #f3e8ff; color: #6b21a8; }
+
+.scene-card {
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    border-top: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 1.1rem 1.25rem;
+    margin-bottom: 0.45rem;
+}
+.scene-meta {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.35rem;
+}
+.scene-title {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 0.65rem;
+}
+.scene-grid {
+    display: grid;
+    grid-template
