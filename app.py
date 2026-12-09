@@ -98,6 +98,4 @@ html, body, [class*="css"] {
     padding: 0.15rem 0.55rem;
     border-radius: 6px;
     font-size: 0.74rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
+    font-weight: 60
